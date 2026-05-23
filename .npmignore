@@ -1,0 +1,11 @@
+# IDE
+.idea/
+
+# Claude Code project settings
+.claude/
+
+# TypeScript source (dist is what gets used)
+src/
+
+# Config files
+tsconfig.json
